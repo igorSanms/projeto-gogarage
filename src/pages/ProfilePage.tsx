@@ -283,7 +283,7 @@ export function ProfilePage({
         <div className="relative h-24 sm:h-28 bg-[#0F172A] overflow-hidden">
           <div className="pointer-events-none absolute -top-16 -right-12 w-72 h-72 rounded-full bg-brand-orange/25 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-16 left-10 w-56 h-56 rounded-full bg-white/5 blur-2xl" />
-          <div className="relative z-10 h-full px-6 flex items-center justify-between">
+          <div className="relative z-10 h-full px-6 pt-4 sm:pt-5 flex items-start justify-between">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold uppercase tracking-wider text-slate-200">
               <ShieldCheck className="w-3.5 h-3.5 text-brand-orange" />
               Minha conta
@@ -335,7 +335,7 @@ export function ProfilePage({
                 />
               </div>
 
-              <div className="pb-1 min-w-0">
+              <div className="min-w-0 bg-white border border-slate-200/80 rounded-2xl px-4 py-2 sm:py-2.5 shadow-sm">
                 <h1 className="font-display font-extrabold text-xl sm:text-2xl text-brand-ink truncate">
                   {fullName || 'Visitante'}
                 </h1>
@@ -705,7 +705,7 @@ export function ProfilePage({
                     </div>
 
                     <div className="relative">
-                      <Flag className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+                      <Flag className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                       <input
                         type="text"
                         maxLength={2}
