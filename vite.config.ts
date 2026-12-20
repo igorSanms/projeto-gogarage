@@ -30,7 +30,7 @@ function prefixPublicImages(): Plugin {
   };
 }
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [react(), tailwindcss(), prefixPublicImages()],
-  base: '/projeto-gogarage/',
-});
+  base: command === 'build' ? '/projeto-gogarage/' : '/',
+}));

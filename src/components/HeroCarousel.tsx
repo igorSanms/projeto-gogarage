@@ -212,11 +212,17 @@ export function HeroCarousel({
             </div>
 
             <div className="lg:col-span-5 flex items-end justify-center lg:justify-end self-end">
-              <img
-                src="/images/homemApontando.png"
-                alt="Apresentador apontando para o Lista 10"
-                className="w-auto h-[300px] sm:h-[360px] lg:h-[435px] max-w-full object-contain object-bottom lg:-translate-x-[70px] pointer-events-none select-none"
-              />
+              <picture className="flex items-end justify-center lg:justify-end max-w-full">
+                <source
+                  media="(min-width: 1024px)"
+                  srcSet="/images/homemApontando.png"
+                />
+                <img
+                  src="/images/apontandoPraCima.png"
+                  alt="Apresentador apontando para o Lista 10"
+                  className="w-auto h-[300px] sm:h-[360px] lg:h-[435px] max-w-full object-contain object-bottom lg:-translate-x-[70px] pointer-events-none select-none"
+                />
+              </picture>
             </div>
           </div>
         </div>
